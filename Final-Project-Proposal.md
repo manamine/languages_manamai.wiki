@@ -25,8 +25,8 @@ How to create a text box in which people can write to interact.
 How not to make errors after people play multiple times.
 
 **Calendar:**  
-November 15 - proposal due
-November 26 (A Sunday - not a class day) Revised proposal due, after feedback
-November 29 - demo #1 (present project progress)
-December 6 - demo #2 (present project progress) / portfolio of semester work due (minus final projects)
+November 15 - proposal due  
+November 26 (A Sunday - not a class day) Revised proposal due, after feedback  
+November 29 - demo #1 (present project progress)  
+December 6 - demo #2 (present project progress) / portfolio of semester work due (minus final projects)  
 December 13 - exhibition / final class / and final documentation of the work is due.
