@@ -19,9 +19,9 @@ TypoRhythm will be projected on a wall, and either connect with headphones or su
 Processing software, speakers, a wall.
 
 **Skills to research and learn:**  
-How to connect Processing to project the video onto a wall.
-How to use sound libraries.
-How to create a text box in which people can write to interact.
+How to connect Processing to project the video onto a wall.  
+How to use sound libraries.  
+How to create a text box in which people can write to interact.  
 How not to make errors after people play multiple times.
 
 **Calendar:**  
