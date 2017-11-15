@@ -2,8 +2,8 @@
 
 **Title: TypoRhythm**
 
-If an alphabet stands for one rhythm,  
-then a word could be a melody.
+_**If an alphabet stands for one rhythm,  **_
+_**then a word could be a melody.**_
 
 **TypoRhythm** will generate a new melody every time that an audience types a word or a sentence in the sketch, yet it will create different vector graphics in the background to give an aesthetic of sounds and visuals in the same time.
 
