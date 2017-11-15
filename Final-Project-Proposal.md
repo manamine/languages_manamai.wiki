@@ -5,7 +5,7 @@
 If an alphabet stands for one rhythm,
 then a word could be a melody.
 
-**TypoRhythm **will generate a new melody every time that an audience types a word or a sentence in the sketch, yet it will create different vector graphics in the background to give an aesthetic of sounds and visuals in the same time.
+TypoRhythm will generate a new melody every time that an audience types a word or a sentence in the sketch, yet it will create different vector graphics in the background to give an aesthetic of sounds and visuals in the same time.
 
 
 In order to create a pattern of sounds and visuals, I’m planning to use Processing and the sound library, also add more sound files in the data. In term of visual, I’m interested in using Punktiert library or other physic-look vectors.
@@ -13,15 +13,12 @@ In order to create a pattern of sounds and visuals, I’m planning to use Proces
 The skills I already know is how to create arrays and simple motion in Processing. I need to research about how to design more advanced-moving vectors and how it can sync perfectly with the sound.
 
 How to Exhibit:
-
 TypoRhythm will be projected on a wall, and either connect with headphones or surrounded by speakers.
 
 Materials:
-
 Processing software, speakers, a wall.
 
 Skills to research and learn:
-
 How to connect Processing to project the video onto a wall.
 How to use sound libraries.
 How to create a text box in which people can write to interact.
