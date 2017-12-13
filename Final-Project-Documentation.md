@@ -1,3 +1,9 @@
+Testing 1 --- 12/10/17  
+![img1](https://image.ibb.co/knNhN6/20171212_202222.jpg)
+
+testing 2 --- 12/11/17  
+[Click here to see vdo demo1](https://youtu.be/s0zgrxrDF3U)
+
 finish by the end of the night 12/13/17
 
 A description of the project.
