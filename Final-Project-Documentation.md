@@ -24,7 +24,7 @@ by typing a letter will not create only a letter anymore but with this project, 
 During the final exhibition, People interact with my work in the way that I would love it to be
 and what I find it very interesting that almost everyone typed their name on the sketch and 
 they're excited to hear and see the result. Viewers are also interested in the virtual keyboard which gave them a different texture of typing and they laugh and have fun with synthesized sounds.
-So far, this is what exactly what I expected. 
+So far, this is what exactly what I expected. In the future, I would love to work collaborate with sound designer to make the sound become more interesting, also I would change the keyboard in a bigger scale that people might type a letter by using their hands or step their feet on it.
 
 **Here is documentary VDO link**
 https://photos.app.goo.gl/P8nT2p3Cxl8XP9mC3
