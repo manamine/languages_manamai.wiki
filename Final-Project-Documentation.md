@@ -1,18 +1,36 @@
-Testing 1 --- 12/10/17  
+**Testing 1 --- 12/10/17  **
 ![img1](https://image.ibb.co/knNhN6/20171212_202222.jpg)
 
-testing 2 --- 12/11/17  
+**testing 2 --- 12/11/17  **
 [Click here to see vdo demo1](https://youtu.be/s0zgrxrDF3U)
 
-finish by the end of the night 12/13/17
 
-A description of the project.
-How to use it (directions, controls).
-A link to the code.
-Image documentation: screen shots, still images, sound, and/or video (depending on the type of project). Ideally, you will show documentation of others interacting with the project.
-Evaluation: During the final exhibition, did people interact with your project as expected? What changes and additions would you make to the project, if you were to work on it further?
+**Final Project --- 12/13/17  **
+A description of the project
+My project named "Stereo-TYPE", it generates a new melody every time that an audience types a word, a sentence or letters, yet it will create different vector graphics that you can use a mouse to interact in the background, to give an aesthetic of sounds and visuals in the same time.
+
+**How it works**
+1. typing some letters to create sounds
+2. moving or clicking a mouse to interact with graphics.
+
+**A link to the code**
+https://github.com/manamine/languages_manamai/tree/master/FinalProject_Manamai
 
 
-how ppl interact 
-what you find interesting about how ppl participate with your work.
+**Feedback**
+I presented it by connecting it with virtual keyboard to tell the stereotype of how 'keyboard' supposed to be,
+by typing a letter will not create only a letter anymore but with this project, it will also create sounds and graphics. 
+
+During the final exhibition, People interact with my work in the way that I would love it to be
+and what I find it very interesting that almost everyone typed their name on the sketch and 
+they're excited to hear and see the result. Viewers are also interested in the virtual keyboard which gave them a different texture of typing and they laugh and have fun with synthesized sounds.
+So far, this is what exactly what I expected. 
+
+**Here is documentary VDO link**
+https://photos.app.goo.gl/P8nT2p3Cxl8XP9mC3
+
+![](https://image.ibb.co/g4Pwjm/20171213_174724.jpg)
+![](https://image.ibb.co/nrONPm/20171213_174529.jpg)
+https://image.ibb.co/juAac6/20171213_174637.jpg
+
 
