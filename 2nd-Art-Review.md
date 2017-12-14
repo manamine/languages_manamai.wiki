@@ -5,6 +5,9 @@ I find it very interesting how the artist presents a small element and make norm
 
 From my opinion, Yuki has a very unique style and outstanding presentation to tell the story of his idea. Although this series does not physically interact with us or interact through software, I think it still interact with our mindset and it makes you keep thinking that if you freeze "a moment of .... " How would it look like?
 
+Super Eggs series
 ![](https://preview.ibb.co/cnFK4m/DSC06093.jpg)
+Paining Series
 ![](https://preview.ibb.co/eY0DVR/DSC06095.jpg)
+Card series
 ![](https://preview.ibb.co/kSxox6/DSC06099.jpg)
