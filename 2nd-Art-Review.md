@@ -5,3 +5,4 @@ I find it very interesting how the artist presents a small element and make norm
 
 From my opinion, Yuki has a very unique style and outstanding presentation to tell the story of his idea. Although this series does not physically interact with us, I think it still interact with our mindset and it makes you keep thinking that if you freeze "a moment of .... " How would it look like?
 
+![](https://preview.ibb.co/cnFK4m/DSC06093.jpg)
