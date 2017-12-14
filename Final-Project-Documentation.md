@@ -31,6 +31,6 @@ https://photos.app.goo.gl/P8nT2p3Cxl8XP9mC3
 
 ![](https://image.ibb.co/g4Pwjm/20171213_174724.jpg)
 ![](https://image.ibb.co/nrONPm/20171213_174529.jpg)
-https://image.ibb.co/juAac6/20171213_174637.jpg
+![](https://image.ibb.co/juAac6/20171213_174637.jpg)
 
 
