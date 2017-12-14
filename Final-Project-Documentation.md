@@ -18,7 +18,7 @@ https://github.com/manamine/languages_manamai/tree/master/FinalProject_Manamai
 
 
 **Feedback**
-I presented it by connecting it with virtual keyboard to tell the stereotype of how 'keyboard' supposed to be,
+I presented it by connecting it with virtual keyboard to change the stereotype of how 'keyboard' supposed to be,
 by typing a letter will not create only a letter anymore but with this project, it will also create sounds and graphics. 
 
 During the final exhibition, People interact with my work in the way that I would love it to be
